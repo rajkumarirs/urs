@@ -1,3 +1,4 @@
 Devops is SDC for Studetns
 Devops Tools are GIT, Jenkins, GitHub, Docker, Kubernets
 Cloud : AWS, Azur, GCP
+this all about DevOps
